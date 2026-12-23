@@ -186,15 +186,16 @@ All functional tests were completed successfully.
 
 Screenshots demonstrating the ROS 2 motor simulator and its functional tests are available in the `screenshots/` directory.
 
-The screenshots include:
+## Screenshots
 
-1. Motor controller node running.
-2. ROS 2 topic verification.
-3. Forward movement.
-4. Reverse movement.
-5. Left turning.
-6. Right turning.
-7. Motor stop response.
+### 1. ROS 2 Node Running
+![Node Running](screenshots/01_node_running.png)
+
+### 2. ROS 2 Topics
+![ROS 2 Topics](screenshots/02_ros_topics.png)
+
+### 3. Motor Movement Tests
+![Motor Movement Tests](screenshots/03_all_movement_tests.png)
 
 ## Technologies Used
 
