@@ -92,7 +92,7 @@ Clone the repository into your ROS 2 workspace:
 
 ```bash
 cd ~/ros2_ws/src
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/joyaljos17/rov_motor_simulator.git
 ```
 
 Build the package:
